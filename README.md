@@ -13,6 +13,7 @@ All puzzles have been created with having fun in mind while exercising some of y
 
 | Year | Challenge | Description |
 |---|---|---|
+| 2026 | [The Secret Lies Within](2026_hashpwnTheSecretLiesWithin/) | A mysterious Christmas puzzle involving 100 hidden hashes, steganography, wordlist generation and critical thinking. |
 | 2025 | [The Twelve Days of Christmas - Double Time](2025_hashpwnThe12DaysofChristmas_DoubleTime/) | Twelve challenges involving hashing algorithms, encoding and critical thinking. |
 | 2024 | [hashpwn Wordlist Challenge](2024_hashpwnWordlistChallenge/) | A Christmas puzzle to uncover the hashpwn wordlist download link. |
 | 2023 | [Riddled History](RiddledHistory/) | Four challenges involving riddles, hash cracking, encrypted files and reverse engineering. |
