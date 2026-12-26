@@ -29,11 +29,8 @@ Examine the file carefully. Pay attention to the details, look for hidden inform
 ### Recommended Tools:
 
 - [hashcat](https://hashcat.net/hashcat/)
-- [MDXfind](https://mdxfind.com/)
-- [hashgen](https://github.com/cyclone-github/hashgen)
 - [spider](https://github.com/cyclone-github/spider)
-- [CyberChef](https://gchq.github.io/CyberChef/)
-- Various file analysis and steganography tools
+- Poppler utilities (`pdfdetach`, `pdftotext`, `Aperi'Solve`, `zsteg`)
 
 ### Hints & Leaderboard:
 
