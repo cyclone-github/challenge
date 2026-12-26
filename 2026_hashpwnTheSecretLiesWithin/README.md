@@ -1,5 +1,7 @@
 # The Secret Lies Within | Christmas 2026 Challenge
 
+![The Secret Lies Within](Midnight%20Station%20Watch%20at%2011_47.png)
+
 The annual hashpwn Christmas Challenge returns with a mysterious Christmas puzzle inspired by Charles Dickens' *The Signal-Man* and *A Christmas Carol*.
 
 A forgotten story, a mysterious message and secrets waiting to be uncovered. Everything you need to solve the challenge lies within the puzzle file.
@@ -18,9 +20,9 @@ A forgotten story, a mysterious message and secrets waiting to be uncovered. Eve
 
 ### Challenge:
 
-Download the puzzle file from the original challenge page:
+Download the puzzle file:
 
-https://forum.hashpwn.net/post/19872
+- [the_secret_lies_within.puzzle](the_secret_lies_within.puzzle)
 
 Examine the file carefully. Pay attention to the details, look for hidden information and follow the clues.
 
